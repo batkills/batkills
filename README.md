@@ -12,7 +12,7 @@
 
 </div>
 
-## 🍃 About me
+## About me
 
 Hey! I'm **Ana Luísa**, a Full Stack Developer focused on web development,
 Node.js and REST APIs. I enjoy building functional applications,
@@ -59,7 +59,7 @@ exploring new technologies and transforming ideas into code.
 <img width="91%" src="https://streak-stats.demolab.com?user=batkills&theme=github-dark&hide_border=true&ring=91CB82&fire=91CB82&currStreakLabel=91CB82"/>
 </div>
 
-## 🌱 Contribution activity
+##  Contribution activity
 
 <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=batkills&bg_color=0D1117&color=91CB82&line=6A994E&point=FFFFFF&area=true&area_color=386641&hide_border=true&height=250"/>
 
